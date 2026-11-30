@@ -3911,12 +3911,474 @@
         "paid": true,
         "forbidsAI": false
       }
+    },
+    {
+      "domain": "forum.nationstates.net",
+      "url": "https://forum.nationstates.net/viewtopic.php?t=53698",
+      "title": "NationStates • View topic - NS World News- Your nation's news",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "techdirt.com",
+      "url": "https://www.techdirt.com/user/corey-g-johnson/",
+      "title": "Corey G. Johnson’s Techdirt Profile",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "newsmediaalliance.org",
+      "url": "https://www.newsmediaalliance.org/news-impact-project-impactful-election-stories/",
+      "title": "News Impact Project: Impactful Election Stories | News/Media Alliance",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "search.slashdot.org",
+      "url": "https://search.slashdot.org/story/18/08/18/018239/after-employee-revolt-google-says-its-not-close-to-launching-search-in-china",
+      "title": "After Employee Revolt, Google Says It's 'Not Close' To Launching Search In China - Slashdot",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "mainedoenews.net",
+      "url": "https://mainedoenews.net/2024/02/14/eliot-elementary-school-civil-rights-team-takes-the-great-kindness-challenge/",
+      "title": "Eliot Elementary School Civil Rights Team Takes the Great Kindness Challenge – Maine DOE Newsroom",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "myhero.com",
+      "url": "https://myhero.com/three-poets",
+      "title": "Poetry | MY HERO",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "notbored.org",
+      "url": "https://www.notbored.org/dead-ends.html",
+      "title": "New York Surveillance Camera Players",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "abc7chicago.com",
+      "url": "https://abc7chicago.com/post/need-story-investigated-contact-abc7-team/1519522/",
+      "title": "Need a story investigated? Contact the ABC7 I-Team - ABC7 Chicago",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "acecomments.mu.nu",
+      "url": "https://acecomments.mu.nu/?post=403685",
+      "title": "Sunday Morning Book Thread - 03-26-2023 [\"Perfessor\" Squirrel]",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "exploit-db.com",
+      "url": "https://www.exploit-db.com/ezines/kr5hou2zh4qtebqk.onion/CUD/CUD519.TXT",
+      "title": "CUD519.TXT",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "sleuthsayers.org",
+      "url": "https://www.sleuthsayers.org/2020/10/",
+      "title": "SleuthSayers: 2020-10",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "zinnedproject.org",
+      "url": "https://www.zinnedproject.org/news/nashville-ncss-2023/colored-conventions/page/19/",
+      "title": "News - Zinn Education Project",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "psu.edu",
+      "url": "https://www.psu.edu/news/world-campus/story/world-campus-community-invited-share-how-ada-has-impacted-their-lives",
+      "title": "World Campus community invited to share how ADA has impacted their lives | Penn State University",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "projectshadowlondon.wordpress.com",
+      "url": "https://projectshadowlondon.wordpress.com/",
+      "title": "The Order of Winter | News on the Grenshall Manor Chronicles, and other stories, projects and adventures of Russell A. Smith",
+      "niche": "civil rights",
+      "operator": "submit a story",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": "5000 words",
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "ourthoughts.ca",
+      "url": "https://www.ourthoughts.ca/2016/03/17/gender-neutral-bathrooms-a-legal-requirement-or-will-your-church-be-exempt/",
+      "title": "Gender neutral bathrooms: a legal requirement, or will your church be exempt? – Our Thoughts",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "plagiarismtoday.com",
+      "url": "https://www.plagiarismtoday.com/2014/11/18/guest-post-why-is-the-copyright-office-denying-protection-to-blogs/",
+      "title": "Guest Post: Why is the Copyright Office Denying Protection to Blogs? - Plagiarism Today",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "legalhistoryblog.blogspot.com",
+      "url": "https://legalhistoryblog.blogspot.com/2008/11/call-for-aslh-related-guest-posts.html",
+      "title": "Legal History Blog: Call for ASLH-related guest posts",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "pagesunbound.wordpress.com",
+      "url": "https://pagesunbound.wordpress.com/2019/01/14/wanted-guest-posts-for-tolkien-reading-event-march-2019/",
+      "title": "Wanted: Guest Posts for Tolkien Reading Event (March 2019) – Pages Unbound | Book Reviews & Discussions",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "democracyfornewmexico.com",
+      "url": "https://www.democracyfornewmexico.com/democracy_for_new_mexico/guest_blogger/page/9/",
+      "title": "Democracy for New Mexico: Guest Blogger",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "rankexploits.com",
+      "url": "https://rankexploits.com/musings/2015/tom-fuller-lukewarmers-way/",
+      "title": "Tom Fuller: Lukewarmers way. | The Blackboard",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "bleedingheartland.com",
+      "url": "https://www.bleedingheartland.com/2018/07/03/new-podcast-filibustered/",
+      "title": "A new podcast: Filibustered! - Bleeding Heartland",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "academeblog.org",
+      "url": "https://academeblog.org/2021/07/19/what-responsibility-do-all-academics-have-to-critical-race-theory/",
+      "title": "What Responsibility Do All Academics Have to Critical Race Theory? | ACADEME BLOG",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "seosandwitch.com",
+      "url": "https://seosandwitch.com/politics-guest-posting-sites/",
+      "title": "High DA Political Blogs Looking For Guest Posts",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "blueoregon.com",
+      "url": "https://www.blueoregon.com/2008/05/unity-begins-at/",
+      "title": "Unity Begins At the Grassroots - BlueOregon",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "bfdblog.com",
+      "url": "https://www.bfdblog.com/page/31/",
+      "title": "Big Fat Deal",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "transadvocate.com",
+      "url": "https://www.transadvocate.com/my-response-to-deputy-attorney-general-james-m-coles-remarks_n_13225.htm",
+      "title": "My response to Deputy Attorney General James M. Cole’s Remarks – TransAdvocate",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "cathyreisenwitz.com",
+      "url": "https://cathyreisenwitz.com/queer-eye-for-the-third-world-guy-homonationalism-and-the-fight-to-save-africa/",
+      "title": "Queer Eye for the Third World Guy: Homonationalism and the Fight to “Save” Africa – Cathy Reisenwitz",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "gritsforbreakfast.blogspot.com",
+      "url": "https://gritsforbreakfast.blogspot.com/2007/06/what-did-lege-really-do-on-tyc-now-that.html",
+      "title": "Grits for Breakfast: What did the Lege really do on TYC now that the dust has cleared? Part I",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "scott-macleod.blogspot.com",
+      "url": "https://scott-macleod.blogspot.com/2009/02/",
+      "title": "Scott MacLeod's Anthropology of Information Technology & Counterculture: February 2009",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "4thwavenow.com",
+      "url": "https://4thwavenow.com/2015/10/15/an-interview-with-uk-writer-activist-and-critic-of-pediatric-transition-stephanie-davies-arai/",
+      "title": "“We should all be very angry”: An interview with UK writer, activist, and critic of pediatric transition, Stephanie Davies-Ar...",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "greaterauckland.org.nz",
+      "url": "https://www.greaterauckland.org.nz/2013/04/15/nimbys-a-problem-of-defining-ones-community/",
+      "title": "NIMBYs: Redefining community? - Greater Auckland",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "whenwomeninspire.com",
+      "url": "https://whenwomeninspire.com/2017/11/06/women-pushed-glass-ceiling-us-politics/",
+      "title": "These women pushed the glass ceiling of U.S. politics - When Women Inspire",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
+    },
+    {
+      "domain": "glowinthewoods.com",
+      "url": "https://www.glowinthewoods.com/blog/2015/10/5/ghosts.html",
+      "title": "Ghosts — glow in the woods",
+      "niche": "civil rights",
+      "operator": "submit a guest post",
+      "found": "2026-11-30",
+      "status": "new",
+      "guidelines": {
+        "notFetchedYet": true
+      }
     }
   ],
   "republishers": [],
   "placements": [],
-  "cursor": 10,
+  "cursor": 20,
   "_readme": "Wargame 32 B1/B2. A LIST, not an outreach system — nothing here contacts anyone. Add landed placements to \"placements\" as {title,url,date} and the republisher crawl starts tracking who copied them. Search is DuckDuckGo HTML, no API key.",
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "errors": []
 }
