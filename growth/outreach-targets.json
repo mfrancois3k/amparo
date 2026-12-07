@@ -4373,12 +4373,171 @@
       "guidelines": {
         "notFetchedYet": true
       }
+    },
+    {
+      "domain": "gwern.net",
+      "url": "https://gwern.net/doc/fiction/science-fiction/1976-bretnor-thecraftofsciencefiction.pdf",
+      "title": "MA(T^yTT^5",
+      "niche": "public defender",
+      "operator": "write for us",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "baseballanalysts.com",
+      "url": "https://baseballanalysts.com/archives/2008/12/",
+      "title": "The Baseball Analysts: December 2008 Archives",
+      "niche": "public defender",
+      "operator": "write for us",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "scarriet.wordpress.com",
+      "url": "https://scarriet.wordpress.com/page/76/",
+      "title": "Scarriet | Poetry & Culture | Page 76",
+      "niche": "public defender",
+      "operator": "write for us",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "tasteofcinema.com",
+      "url": "https://www.tasteofcinema.com/2018/the-10-most-influential-movies-on-cinematic-language/",
+      "title": "The 10 Most Influential Movies On Cinematic Language – Taste of Cinema – Movie Reviews and Classic Movie Lists",
+      "niche": "public defender",
+      "operator": "write for us",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": true,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "americancontractorsiniraq.com",
+      "url": "https://www.americancontractorsiniraq.com/",
+      "title": "American Contractors In Iraq – Defence Technology",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "jaypeeonline.net",
+      "url": "https://jaypeeonline.net/press-release/microsoft-entra/",
+      "title": "Microsoft Entra - Secure Access For A Connected World » JaypeeOnline",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "matchboxdesigngroup.com",
+      "url": "https://matchboxdesigngroup.com/blog/dns-probe-finished-nxdomain-what-it-is-and-9-ways-to-fix-the-problem/",
+      "title": "DNS_PROBE_FINISHED_NXDOMAIN | What Is It | Matchbox",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "pekingduck.org",
+      "url": "https://www.pekingduck.org/2005/09/let-1000-comments-bloom-2/",
+      "title": "Let 1,000 comments bloom » The Peking Duck",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "4thwavenow.wordpress.com",
+      "url": "https://4thwavenow.wordpress.com/2015/10/15/an-interview-with-uk-writer-activist-and-critic-of-pediatric-transition-stephanie-davies-arai/",
+      "title": "“We should all be very angry”: An interview with UK writer, activist, and critic of pediatric transition, Stephanie Davies-Ar...",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "browngirlmagazine.com",
+      "url": "https://browngirlmagazine.com/7-effective-ways-to-help-fight-for-immigrant-rights/",
+      "title": "7 Effective Ways to Help Fight for Immigrant Rights",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "blog.rabbijason.com",
+      "url": "https://blog.rabbijason.com/2014/",
+      "title": "The Rabbi with a Blog (Rabbi Jason Miller): 2014",
+      "niche": "public defender",
+      "operator": "submit a guest post",
+      "found": "2026-12-07",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
     }
   ],
   "republishers": [],
   "placements": [],
-  "cursor": 20,
+  "cursor": 30,
   "_readme": "Wargame 32 B1/B2. A LIST, not an outreach system — nothing here contacts anyone. Add landed placements to \"placements\" as {title,url,date} and the republisher crawl starts tracking who copied them. Search is DuckDuckGo HTML, no API key.",
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "errors": []
 }
