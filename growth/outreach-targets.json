@@ -4532,12 +4532,258 @@
       "guidelines": {
         "parseFailed": true
       }
+    },
+    {
+      "domain": "dukespace.lib.duke.edu",
+      "url": "https://dukespace.lib.duke.edu/server/api/core/bitstreams/7ae7066c-4c97-4161-b3a2-50d7d91e545c/content",
+      "title": "Eliminating Tobacco-Related Disease and Death: Addressing Disparities",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-116hr133enr/pdf/BILLS-116hr133enr.pdf",
+      "title": "H. R. 133 One Hundred Sixteenth Congress of the United States of America",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "ctinsider.com",
+      "url": "https://www.ctinsider.com/projects/latinonews/meet-latino-communities-reporting-lab-community-advisory-board/",
+      "title": "Meet the Community Advisory Board for the Latino Communities Reporting Lab",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "cbsnews.com",
+      "url": "https://www.cbsnews.com/colorado/news/denvers-latino-community-solutions-rising-costs-workforce-shortages/",
+      "title": "Denver's Latino community working towards solutions amid rising costs, workforce shortages - CBS Colorado",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "journals.dartmouth.edu",
+      "url": "https://journals.dartmouth.edu/latinox/resource_center/academics2.shtml",
+      "title": "The Latino Directory: Research Centers & Institutes",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "ejournals.bc.edu",
+      "url": "https://ejournals.bc.edu/index.php/elements/article/download/9069/8178/15465",
+      "title": "Elements",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "repository.si.edu",
+      "url": "https://repository.si.edu/server/api/core/bitstreams/d0274b3f-0393-4058-a5df-4a0ba0a4f195/content",
+      "title": "(do not- remote) Smithsonian Fiscal Year 2011",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "journals.library.columbia.edu",
+      "url": "https://journals.library.columbia.edu/index.php/cjrl/issue/download/959/273",
+      "title": "COLUMBIA JOURNAL OF RACE AND LAW",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "whynewsmatters.org",
+      "url": "https://whynewsmatters.org/programs/communities/news-or-noise/",
+      "title": "News or Noise? - A Why News Matters Community News Literacy Program",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "widerscreen.fi",
+      "url": "https://widerscreen.fi/avainsana/review-article/",
+      "title": "review article",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "forum.zcashcommunity.com",
+      "url": "https://forum.zcashcommunity.com/t/roosevelt-gordones-for-zcg-june-2024/47794",
+      "title": "Roosevelt Gordones for ZCG (June 2024) - ZCG Elections - Zcash Community Forum",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "americanlatinomuseum.org",
+      "url": "https://americanlatinomuseum.org/blog/page/6/",
+      "title": "Blog - American Latino Museum",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "folklife.si.edu",
+      "url": "https://folklife.si.edu/talkstory/2015/on-fences-plazas-and-latino-urbanism-a-conversation-with-james-rojas",
+      "title": "On Fences, Plazas, and Latino Urbanism: A Conversation with James Rojas | Smithsonian Center for Folklife and Cultural Heritage",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "parseFailed": true
+      }
+    },
+    {
+      "domain": "prurgent.com",
+      "url": "https://www.prurgent.com/2020-11-17/pressrelease471884.htm",
+      "title": "Alliance of Latinx Leadership and Policy Congratulates the Biden-Harris Administration on Record-Breaking, Decisive Victory -...",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "ncdhhs.gov",
+      "url": "https://www.ncdhhs.gov/radon-nc-state-health-assessment-2025/open",
+      "title": "STATE HEALTH ASSESSMENT",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "amaejournal.utsa.edu",
+      "url": "https://amaejournal.utsa.edu/index.php/AMAE/issue/download/6/5",
+      "title": "TABLE OF CONTENTS Editors’ Message 1 INTRODUCTION Liberating Ourselves: Agency, Resistance and Possibilities 2-4 for Change a...",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
+    },
+    {
+      "domain": "smcgov.org",
+      "url": "https://www.smcgov.org/media/53471/download",
+      "title": "Volume 1—Planning-Area-Wide Elements",
+      "niche": "latino community news",
+      "operator": "contribute",
+      "found": "2026-12-15",
+      "status": "new",
+      "guidelines": {
+        "wordCount": null,
+        "links": "unstated",
+        "paid": false,
+        "forbidsAI": false
+      }
     }
   ],
   "republishers": [],
   "placements": [],
-  "cursor": 30,
+  "cursor": 40,
   "_readme": "Wargame 32 B1/B2. A LIST, not an outreach system — nothing here contacts anyone. Add landed placements to \"placements\" as {title,url,date} and the republisher crawl starts tracking who copied them. Search is DuckDuckGo HTML, no API key.",
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "errors": []
 }
