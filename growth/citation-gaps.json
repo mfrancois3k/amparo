@@ -1,100 +1,16 @@
 {
   "_readme": "Topic queue mined from Wikipedia {{Citation needed}} tags. READ-ONLY: nothing here may be used to edit Wikipedia. Every claim is a legal claim and needs primary-statute verification plus the state-law-matrix.md gate before it can become an Amparo page.",
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "keywords": 12,
-  "articlesScanned": 63,
-  "found": 66,
+  "articlesScanned": 55,
+  "found": 52,
   "errors": [],
   "gaps": [
     {
-      "title": "School bus traffic stop laws",
-      "claim": "However, it is unclear whether having reported a decrease in passing violators is due to difficulty to report or better compliance by motorists.",
-      "keyword": "traffic stop",
-      "url": "https://en.wikipedia.org/wiki/School_bus_traffic_stop_laws"
-    },
-    {
-      "title": "School bus traffic stop laws",
-      "claim": "With this innovative technology they can identify and punish violators. ==Other countries outside North America == Traffic laws in other countries do not require vehicles to stop.",
-      "keyword": "traffic stop",
-      "url": "https://en.wikipedia.org/wiki/School_bus_traffic_stop_laws"
-    },
-    {
-      "title": "School bus traffic stop laws",
-      "claim": "In New Zealand, the New Zealand Transport Agency decided that the speed limit passing a stopped school bus should not be raised based on probabilities of pedestrian deaths if hit at different speeds, nor has it supported requiring fully stopping and waiting for school buses loading and unloading children as in the United States and Canada.",
-      "keyword": "traffic stop",
-      "url": "https://en.wikipedia.org/wiki/School_bus_traffic_stop_laws"
-    },
-    {
-      "title": "Random checkpoint",
-      "claim": "Checkpoints are also often set near the exit points of public events where people have been drinking to prevent large numbers of drunk drivers from being released into traffic simultaneously from the event.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Random_checkpoint"
-    },
-    {
-      "title": "Random checkpoint",
-      "claim": "There are various guidelines outlined by jurisdictional and international law for sobriety checkpoints;",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Random_checkpoint"
-    },
-    {
-      "title": "Random checkpoint",
-      "claim": "Law enforcement often posts or announces in advance that these checkpoints will occur and at what location.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Random_checkpoint"
-    },
-    {
-      "title": "Random checkpoint",
-      "claim": "The machine used to perform a breath analysis is more sophisticated than the portable device that is used to administer a roadside RBT with the results of a breath analysis being used as evidence in court to prove a drunk driving charge.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Random_checkpoint"
-    },
-    {
-      "title": "Random checkpoint",
-      "claim": "Trials of the program will be in Sydney's eastern suburbs.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Random_checkpoint"
-    },
-    {
-      "title": "Random checkpoint",
-      "claim": "Trials of the program will be in Sydney's eastern suburbs. Drunk driving continues to be one of the main causes of road fatalities and injuries, responsible for 30 percent of road fatalities across Australia.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Random_checkpoint"
-    },
-    {
-      "title": "Checkpoint Charlie",
-      "claim": "The East Germans referred officially to Checkpoint Charlie as the (\"Border Crossing Point\") .",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
-    },
-    {
-      "title": "Checkpoint Charlie",
-      "claim": "Western units were deployed in the middle of the night in early September with live armaments and vehicles, in order to enforce the ban.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
-    },
-    {
-      "title": "Checkpoint Charlie",
-      "claim": "Gallery walls along Friedrichstraße and Zimmerstraße give information about escape attempts, how the checkpoint was expanded, and its significance during the Cold War, including the confrontation of Soviet and American tanks in 1961, and an overview of other important memorial sites and museums about the division of Germany and the wall.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
-    },
-    {
-      "title": "Checkpoint Charlie",
-      "claim": "The city tried to save the tower but failed, as it was not classified as a historic landmark,",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
-    },
-    {
-      "title": "Checkpoint Charlie",
-      "claim": "The \"Mauermuseum - Museum Haus am Checkpoint Charlie\" was opened on 14 June 1963",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
-    },
-    {
-      "title": "Checkpoint Charlie",
-      "claim": "The museum is housed in part in the \"House at Checkpoint Charlie\" building by architect Peter Eisenman.",
-      "keyword": "police checkpoint",
-      "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
+      "title": "Stop-and-frisk in New York City",
+      "claim": "Giuliani (mayor 1994–2001) and Bratton presided over an expansion of the New York police department and a crackdown on low-level crimes, including fare evasion, public drinking, public urination, graffiti artists, and \"squeegee men\".",
+      "keyword": "terry stop",
+      "url": "https://en.wikipedia.org/wiki/Stop-and-frisk_in_New_York_City"
     },
     {
       "title": "Implied consent",
